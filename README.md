@@ -63,13 +63,13 @@ Ventas ──(Cod_Prov)──▶ Tabla_Provincias ──(Capital)──▶ Tabla
 ## 🚀 Cómo abrirlo
 
 1. Descargá el repositorio.
-2. Abrí `Solución_al_Proyecto_del_Día_2.pbix` con **Power BI Desktop** (gratuito, solo para Windows).
+2. Abrí `Power Bi` con **Power BI Desktop** (gratuito, solo para Windows).
 3. Si Power BI pide actualizar las rutas de los datos, apuntá `Ventas.csv` y `Tablas_Auxiliares.xlsx` a la carpeta `data/`.
 
 ## 🗂️ Estructura del repositorio
 
 ```
-├── Solución_al_Proyecto_del_Día_2.pbix   # Dashboard
+├── Power Bi   # Dashboard
 ├── data/
 │   ├── Ventas.csv
 │   └── Tablas_Auxiliares.xlsx
