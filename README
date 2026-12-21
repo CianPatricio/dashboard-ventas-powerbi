@@ -86,7 +86,3 @@ Power BI Desktop · Power Query · Modelo de datos con relaciones · Visuales de
 - Agregar **tarjetas con indicadores** (total de unidades, provincia líder, crecimiento mensual) y **segmentadores** por provincia, producto y mes.
 - Crear **medidas en DAX**: participación porcentual por provincia y producto y variación mes a mes.
 - Replicar el análisis en Python (pandas) para validar que los números coincidan.
-
-## 👤 Autor
-
-**Patricio Ruben Cian** · Analista Universitario en Sistemas de Computación · [LinkedIn](https://www.linkedin.com/in/<tu-perfil>) · [GitHub](https://github.com/CianPatricio)
